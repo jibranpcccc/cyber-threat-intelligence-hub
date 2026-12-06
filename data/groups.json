@@ -1,5 +1,24 @@
 [
   {
+    "id": "cyber-threat-intelligence-osint-collective-discord-13",
+    "title": "TryHackMe Cyber Training Discord",
+    "platform": "Discord",
+    "category": "TryHackMe",
+    "memberCount": "140,000+ members",
+    "description": "Hands-on cybersecurity training server covering room hints, defense fundamentals, and certifications.",
+    "joinUrl": "https://discord.gg/tryhackme",
+    "tags": [
+      "tryhackme",
+      "training",
+      "certifications",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "cyber-threat-intelligence-osint-collective-discord-12",
     "title": "HackTheBox Official Discord",
     "platform": "Discord",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -434,24 +453,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cyber-threat-intelligence-osint-collective-discord-13",
-    "title": "TryHackMe Cyber Training Discord",
-    "platform": "Discord",
-    "category": "TryHackMe",
-    "memberCount": "140,000+ members",
-    "description": "Hands-on cybersecurity training server covering room hints, defense fundamentals, and certifications.",
-    "joinUrl": "https://discord.gg/tryhackme",
-    "tags": [
-      "tryhackme",
-      "training",
-      "certifications",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "cyber-threat-intelligence-osint-collective-github-14",
