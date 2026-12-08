@@ -1,5 +1,24 @@
 [
   {
+    "id": "cyber-threat-intelligence-osint-collective-telegram-15",
+    "title": "Cybersecurity Real-Time News Telegram",
+    "platform": "Telegram",
+    "category": "News",
+    "memberCount": "95,000+ members",
+    "description": "Instant notifications on global cyber espionage campaigns, data breaches, and vulnerability exploits.",
+    "joinUrl": "https://t.me/cybersecurity_news",
+    "tags": [
+      "telegram",
+      "news",
+      "breaches",
+      "cybersecurity"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "cyber-threat-intelligence-osint-collective-github-14",
     "title": "OWASP Threat Modeling Discussions",
     "platform": "GitHub",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -471,24 +490,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cyber-threat-intelligence-osint-collective-telegram-15",
-    "title": "Cybersecurity Real-Time News Telegram",
-    "platform": "Telegram",
-    "category": "News",
-    "memberCount": "95,000+ members",
-    "description": "Instant notifications on global cyber espionage campaigns, data breaches, and vulnerability exploits.",
-    "joinUrl": "https://t.me/cybersecurity_news",
-    "tags": [
-      "telegram",
-      "news",
-      "breaches",
-      "cybersecurity"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "cyber-threat-intelligence-osint-collective-telegram-16",
