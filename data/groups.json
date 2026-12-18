@@ -1,5 +1,23 @@
 [
   {
+    "id": "cyber-threat-intelligence-osint-collective-discord-19",
+    "title": "Bounty Hunters Discord",
+    "platform": "Discord",
+    "category": "Bounty",
+    "memberCount": "40,000+ members",
+    "description": "Live bug bounty collaboration, methodology exchange, and scope analysis.",
+    "joinUrl": "https://discord.gg/bugbounty",
+    "tags": [
+      "bugbounty",
+      "collaboration",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "cyber-threat-intelligence-osint-collective-reddit-18",
     "title": "r/bugbounty Vulnerability Research",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -547,23 +565,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cyber-threat-intelligence-osint-collective-discord-19",
-    "title": "Bounty Hunters Discord",
-    "platform": "Discord",
-    "category": "Bounty",
-    "memberCount": "40,000+ members",
-    "description": "Live bug bounty collaboration, methodology exchange, and scope analysis.",
-    "joinUrl": "https://discord.gg/bugbounty",
-    "tags": [
-      "bugbounty",
-      "collaboration",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "cyber-threat-intelligence-osint-collective-reddit-20",
