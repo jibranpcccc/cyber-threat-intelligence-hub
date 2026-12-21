@@ -1,5 +1,24 @@
 [
   {
+    "id": "cyber-threat-intelligence-osint-collective-reddit-20",
+    "title": "r/linux Hardened Kernels & Defense",
+    "platform": "Reddit",
+    "category": "Linux",
+    "memberCount": "1,100,000+ members",
+    "description": "SELinux policies, AppArmor profiles, kernel auditing, and secure system configuration.",
+    "joinUrl": "https://www.reddit.com/r/linux/",
+    "tags": [
+      "linux",
+      "selinux",
+      "hardening",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "cyber-threat-intelligence-osint-collective-discord-19",
     "title": "Bounty Hunters Discord",
     "platform": "Discord",
@@ -14,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -565,24 +584,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cyber-threat-intelligence-osint-collective-reddit-20",
-    "title": "r/linux Hardened Kernels & Defense",
-    "platform": "Reddit",
-    "category": "Linux",
-    "memberCount": "1,100,000+ members",
-    "description": "SELinux policies, AppArmor profiles, kernel auditing, and secure system configuration.",
-    "joinUrl": "https://www.reddit.com/r/linux/",
-    "tags": [
-      "linux",
-      "selinux",
-      "hardening",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "cyber-threat-intelligence-osint-collective-reddit-21",
