@@ -1,5 +1,24 @@
 [
   {
+    "id": "cyber-threat-intelligence-osint-collective-reddit-21",
+    "title": "r/Python Security Scripting & Exploit PoCs",
+    "platform": "Reddit",
+    "category": "Python",
+    "memberCount": "1,250,000+ members",
+    "description": "Developing security tools with Python: Scapy packet manipulation, Yara Python bindings, and CTI parsers.",
+    "joinUrl": "https://www.reddit.com/r/Python/",
+    "tags": [
+      "python",
+      "scapy",
+      "cti-parser",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "cyber-threat-intelligence-osint-collective-reddit-20",
     "title": "r/linux Hardened Kernels & Defense",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -584,24 +603,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cyber-threat-intelligence-osint-collective-reddit-21",
-    "title": "r/Python Security Scripting & Exploit PoCs",
-    "platform": "Reddit",
-    "category": "Python",
-    "memberCount": "1,250,000+ members",
-    "description": "Developing security tools with Python: Scapy packet manipulation, Yara Python bindings, and CTI parsers.",
-    "joinUrl": "https://www.reddit.com/r/Python/",
-    "tags": [
-      "python",
-      "scapy",
-      "cti-parser",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "cyber-threat-intelligence-osint-collective-telegram-22",
