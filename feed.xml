@@ -4,10 +4,17 @@
     <title>Cyber Threat Intelligence &amp; OSINT Collective</title>
     <link>https://cyber-threat-intelligence-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:38:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:52:54 GMT</lastBuildDate>
     <atom:link href="https://cyber-threat-intelligence-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: r/programming Vulnerability Analysis Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/programming/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/cyber-threat-intelligence-hub/#cyber-threat-intelligence-osint-collective-reddit-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:52:54 GMT</pubDate>
+      <description>Newly verified community added to Cyber Threat Intelligence &amp; OSINT Collective: Industry discussions on software supply chain security, dependency auditing, and safe development.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: The Programmer's Hangout Discord (Discord)</title>
       <link>https://discord.gg/programming</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/cyber-threat-intelligence-hub/#cyber-threat-intelligence-osint-collective-discord-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/cyber-threat-intelligence-hub/#cyber-threat-intelligence-osint-collective-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:24:11 GMT</pubDate>
       <description>Newly verified community added to Cyber Threat Intelligence &amp; OSINT Collective: Cyber Threat Intelligence analysts sharing APT reports, MITRE ATT&amp;CK mappings, and IoCs.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/cyber-threat-intelligence-hub/#cyber-threat-intelligence-hub-forum-20260923-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:02:49 GMT</pubDate>
-      <description>Newly verified community added to Cyber Threat Intelligence &amp; OSINT Collective: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
 </rss>
