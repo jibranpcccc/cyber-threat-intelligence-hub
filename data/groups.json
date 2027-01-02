@@ -1,5 +1,24 @@
 [
   {
+    "id": "cyber-threat-intelligence-osint-collective-discord-26",
+    "title": "Devcord Secure Devops Discord",
+    "platform": "Discord",
+    "category": "DevSecOps",
+    "memberCount": "75,000+ members",
+    "description": "Integrating SAST and DAST scanners into CI/CD pipelines, container auditing, and secrets management.",
+    "joinUrl": "https://discord.gg/devcord",
+    "tags": [
+      "devsecops",
+      "sast",
+      "security",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "cyber-threat-intelligence-osint-collective-reddit-25",
     "title": "r/programming Vulnerability Analysis Hub",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -676,24 +695,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "cyber-threat-intelligence-osint-collective-discord-26",
-    "title": "Devcord Secure Devops Discord",
-    "platform": "Discord",
-    "category": "DevSecOps",
-    "memberCount": "75,000+ members",
-    "description": "Integrating SAST and DAST scanners into CI/CD pipelines, container auditing, and secrets management.",
-    "joinUrl": "https://discord.gg/devcord",
-    "tags": [
-      "devsecops",
-      "sast",
-      "security",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "cyber-threat-intelligence-osint-collective-discord-27",
